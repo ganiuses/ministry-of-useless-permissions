@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ministry of Useless Permissions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app" class="app">
+
+    <!-- Screen 1: Home -->
+    <section id="screen-home" class="screen active">
+      <div id="parody-strip" class="parody-strip" role="note">Parody website. Not a real government.</div>
+
+      <header class="site-header">
+        <div id="crest-wrap" class="crest-wrap">
+          <svg id="ministry-crest" class="ministry-crest" viewBox="0 0 180 180" width="140" height="140" role="img" aria-label="Official crest showing a stern pigeon holding a rubber stamp">
+            <defs>
+              <path id="crest-seal-arc" d="M 25,90 A 65,65 0 0,0 155,90" />
+            </defs>
+            <!-- Outer official seal rings -->
+            <circle cx="90" cy="90" r="82" fill="#F2F2EE" stroke="#0B1526" stroke-width="3.5" />
+            <circle cx="90" cy="90" r="73" fill="none" stroke="#0B1526" stroke-width="1.5" stroke-dasharray="4 3" />
+            <!-- Decorative side dots -->
+            <circle cx="24" cy="90" r="2.5" fill="#D4AF37" stroke="#0B1526" stroke-width="0.8" />
+            <circle cx="156" cy="90" r="2.5" fill="#D4AF37" stroke="#0B1526" stroke-width="0.8" />
+            <!-- Perch baseline -->
+            <line x1="44" y1="136" x2="112" y2="136" stroke="#050505" stroke-width="2.5" stroke-linecap="round" />
+            <!-- Pigeon tail feathers -->
+            <path d="M58 108 L32 124 L39 131 L64 117 Z" fill="#0B1526" stroke="#050505" stroke-width="2" stroke-linejoin="round" />
+            <!-- Pigeon legs and feet -->
+            <path d="M70 121 L68 136 M62 136 H74" stroke="#A61B1B" stroke-width="2.5" stroke-linecap="round" />
+            <path d="M84 121 L84 136 M78 136 H90" stroke="#A61B1B" stroke-width="2.5" stroke-linecap="round" />
+            <!-- Pigeon torso -->
+            <ellipse cx="76" cy="98" rx="22" ry="27" transform="rotate(-8 76 98)" fill="#0B1526" stroke="#050505" stroke-width="2.5" />
+            <!-- Breast highlight -->
+            <path d="M85 77 C96 86 96 109 83 120" fill="none" stroke="#F2F2EE" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+            <!-- Neck collar stripes -->
+            <path d="M62 76 Q77 82 92 76" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" />
+            <path d="M61 81 Q77 87 93 81" fill="none" stroke="#F2F2EE" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+            <!-- Pigeon neck & head -->
+            <path d="M63 80 L61 59 C61 45 95 45 95 59 L92 80 Z" fill="#0B1526" stroke="#050505" stroke-width="2.5" stroke-linejoin="round" />
+            <!-- Stern eye and angled eyebrow -->
+            <circle cx="83" cy="55" r="3.4" fill="#F2F2EE" />
+            <circle cx="84" cy="55" r="1.7" fill="#050505" />
+            <line x1="72" y1="46" x2="91" y2="52" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" />
+            <!-- Sharp beak -->
+            <polygon points="94,54 110,59 94,64" fill="#D4AF37" stroke="#050505" stroke-width="2" stroke-linejoin="round" />
+            <!-- Folded left wing -->
+            <path d="M68 90 C58 96 58 116 73 116 C83 116 88 106 86 94 Z" fill="#050505" stroke="#F2F2EE" stroke-width="1.5" stroke-linejoin="round" />
+            <!-- Rubber stamp -->
+            <circle cx="132" cy="78" r="7" fill="#D4AF37" stroke="#050505" stroke-width="2" />
+            <path d="M127 84 L124 101 L140 101 L137 84 Z" fill="#0B1526" stroke="#050505" stroke-width="2" stroke-linejoin="round" />
+            <rect x="115" y="101" width="34" height="8" rx="1.5" fill="#050505" stroke="#050505" stroke-width="1.5" />
+            <rect x="117" y="109" width="30" height="5" fill="#A61B1B" stroke="#050505" stroke-width="1.5" />
+            <!-- Stamp impact marks -->
+            <line x1="119" y1="120" x2="145" y2="120" stroke="#A61B1B" stroke-width="2.5" stroke-dasharray="6 3" stroke-linecap="round" />
+            <line x1="124" y1="125" x2="140" y2="125" stroke="#A61B1B" stroke-width="2" stroke-linecap="round" />
+            <!-- Raised wing holding stamp handle -->
+            <path d="M88 91 C102 85 116 87 128 91 L126 99 C114 95 102 95 89 101 Z" fill="#050505" stroke="#F2F2EE" stroke-width="1.5" stroke-linejoin="round" />
+            <!-- Curved seal label inside inner ring -->
+            <text font-family="Georgia, serif" font-size="7.5" font-weight="bold" letter-spacing="1" fill="#0B1526">
+              <textPath href="#crest-seal-arc" startOffset="50%" text-anchor="middle">OFFICIAL SEAL</textPath>
+            </text>
+          </svg>
+        </div>
+
+        <nav id="home-menu" class="home-menu" aria-label="Ministry departments">
+          <span class="menu-item">Most Wanted Biscuits</span>
+          <span class="menu-item">Nap Intelligence</span>
+          <span class="menu-item">Sock Crimes</span>
+        </nav>
+      </header>
+
+      <div id="home-layout" class="home-layout">
+        <div id="home-intro" class="home-intro">
+          <h1 id="site-title" class="site-title">The Ministry of Useless Permissions</h1>
+          <p id="site-subtitle" class="site-subtitle">Official bureaucratic approval for deeply unimportant life choices.</p>
+          <div class="home-actions">
+            <button type="button" id="btn-start" class="btn btn-primary">Apply for Permission</button>
+          </div>
+        </div>
+
+        <aside id="priority-cases" class="priority-cases">
+          <h2 id="priority-title" class="priority-title">Priority Cases</h2>
+          <ul id="priority-list" class="priority-list">
+            <li class="priority-item">
+              <button type="button" id="priority-biscuit" class="priority-btn" data-request="biscuit">One More Biscuit</button>
+            </li>
+            <li class="priority-item">
+              <button type="button" id="priority-nap" class="priority-btn" data-request="nap">Emergency Nap</button>
+            </li>
+            <li class="priority-item">
+              <button type="button" id="priority-alarm" class="priority-btn" data-request="alarm">Ignoring the Alarm</button>
+            </li>
+            <li class="priority-item">
+              <button type="button" id="priority-socks" class="priority-btn" data-request="socks">Socks to Bed</button>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Screen 2: Form (no typed input) -->
+    <section id="screen-form" class="screen">
+      <h2 class="screen-title">Submit Your Application</h2>
+      <form id="permission-form" class="permission-form" novalidate>
+        <div class="form-step">
+          <p class="step-label">1. Choose a request:</p>
+          <div id="request-grid" class="request-grid">
+            <button type="button" id="req-biscuit" class="request-btn" data-request="biscuit">Biscuit</button>
+            <button type="button" id="req-nap" class="request-btn" data-request="nap">Nap</button>
+            <button type="button" id="req-alarm" class="request-btn" data-request="alarm">Alarm</button>
+            <button type="button" id="req-socks" class="request-btn" data-request="socks">Socks</button>
+          </div>
+        </div>
+
+        <div id="question-section" class="form-step hidden">
+          <p class="step-label">2. Answer the Ministry's question:</p>
+          <p id="question-text" class="question-text"></p>
+          <div id="options-list" class="options-list"></div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="btn-submit" class="btn btn-primary" disabled>Send by Pigeon</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Screen 3: 10-Second Pigeon Queue -->
+    <section id="screen-queue" class="screen">
+      <h2 class="screen-title">Pigeon Queue in Progress</h2>
+      <div id="pigeon-stage" class="pigeon-stage" aria-hidden="true">
+        <span id="pigeon-icon" class="pigeon-icon">
+          <svg viewBox="0 0 96 96" width="1em" height="1em" focusable="false">
+            <path d="M26 57 L8 68 L14 74 L31 64 Z" fill="#F2F2EE" stroke="#0B1526" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M39 67 L37 81 M32 81 H42" stroke="#A61B1B" stroke-width="3" stroke-linecap="round" />
+            <path d="M51 67 L51 81 M46 81 H56" stroke="#A61B1B" stroke-width="3" stroke-linecap="round" />
+            <ellipse cx="44" cy="52" rx="18" ry="20" transform="rotate(-12 44 52)" fill="#F2F2EE" stroke="#0B1526" stroke-width="2.5" />
+            <path d="M34 36 Q46 41 57 36" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" />
+            <path d="M35 39 L35 23 C35 12 58 12 58 23 L56 39 Z" fill="#F2F2EE" stroke="#0B1526" stroke-width="2.5" stroke-linejoin="round" />
+            <circle cx="50" cy="22" r="2.8" fill="#050505" />
+            <line x1="41" y1="15" x2="55" y2="19" stroke="#0B1526" stroke-width="2.8" stroke-linecap="round" />
+            <polygon points="58,21 72,25 58,29" fill="#D4AF37" stroke="#0B1526" stroke-width="2" stroke-linejoin="round" />
+            <path d="M37 45 C29 50 30 64 44 64 C52 64 56 56 54 47 Z" fill="#0B1526" stroke="#F2F2EE" stroke-width="1.5" stroke-linejoin="round" />
+            <line x1="20" y1="81" x2="72" y2="81" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+      </div>
+      <p class="countdown-label">Estimated arrival: <span id="queue-countdown" class="queue-countdown">10</span>s</p>
+      <div id="queue-progress-wrap" class="queue-progress-wrap">
+        <div id="queue-progress-bar" class="queue-progress-bar"></div>
+      </div>
+      <p id="queue-line" class="queue-line"></p>
+    </section>
+
+    <!-- Screen 4: Verdict Stamp -->
+    <section id="screen-verdict" class="screen">
+      <h2 class="screen-title">Official Verdict</h2>
+      <div id="verdict-card" class="verdict-card">
+        <div id="verdict-stamp" class="stamp"></div>
+        <p class="detail-row"><span class="detail-label">Applicant:</span> <span id="verdict-nickname" class="detail-value"></span></p>
+        <p class="detail-row"><span class="detail-label">Request:</span> <span id="verdict-request" class="detail-value"></span></p>
+        <p id="verdict-message" class="verdict-message"></p>
+      </div>
+      <div class="screen-actions">
+        <button type="button" id="btn-certificate" class="btn btn-primary">View Certificate</button>
+      </div>
+    </section>
+
+    <!-- Screen 5: Certificate -->
+    <section id="screen-certificate" class="screen">
+      <article id="certificate-card" class="certificate">
+        <h2 id="cert-title" class="cert-title">Official Certificate of Useless Permission</h2>
+        <p class="detail-row"><span class="detail-label">Reference No.:</span> <span id="cert-id" class="detail-value"></span></p>
+        <div id="cert-stamp" class="stamp"></div>
+        <p class="detail-row"><span class="detail-label">Awarded To:</span> <span id="cert-nickname" class="detail-value"></span></p>
+        <p class="detail-row"><span class="detail-label">Request:</span> <span id="cert-request" class="detail-value"></span></p>
+        <p class="detail-row"><span class="detail-label">Sworn Answer:</span> <span id="cert-answer" class="detail-value"></span></p>
+        <p id="cert-message" class="cert-message"></p>
+        <p class="detail-row"><span class="detail-label">Issued On:</span> <span id="cert-date" class="detail-value"></span></p>
+      </article>
+      <div class="screen-actions">
+        <button type="button" id="btn-apply-again" class="btn btn-secondary">Apply Again</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="messages.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
